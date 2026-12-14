@@ -33,7 +33,7 @@ Ensure the domain shown is "admin.shopify.com", and click "Grant permission" :
 Then paste in the following CSS code : 
 
 ```css
-div[class^='_GlobalRibbonContainer'] { display: none }
+div[class^="_GlobalRibbonContainer"] [data-frame-footer-outlet="center"] { display: none }
 ```
 ![Open Admin](https://img.yagisoftware.com/35-how-to-hide-sidekick/step3.png)
 

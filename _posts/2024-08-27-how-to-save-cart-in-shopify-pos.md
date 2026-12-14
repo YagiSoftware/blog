@@ -46,7 +46,7 @@ After creating the POS Cart, you can now access this cart (filled with the items
 
 ## Save progress of in-store customer, and serve more customers! (and happier customer)
 
-<a href="https://apps.shopify.com/yagi-pos-cart-helper?utm_source=yagi" target="_blank">Yagi POS Cart Helper app</a> comes with a 14-day free trial, give it a try you if you would like to save cart progress, serve more customers and increase customer happiness!
+<a href="https://apps.shopify.com/yagi-pos-cart-helper?utm_source=yagi" target="_blank">Yagi POS Cart Helper app</a> comes with a 7-day free trial, give it a try you if you would like to save cart progress, serve more customers and increase customer happiness!
 
 I understand it might be hard to trust a random app you came across on internet, you can refer to [these reviews on these other apps I made, from happy store owners](https://apps.shopify.com/partners/yagi-software), most of them has used my apps for many years and are very happy with it.
 
